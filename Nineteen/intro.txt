@@ -1,0 +1,83 @@
+// let num:string = "178523762"
+// num = 8754 // no is no0t assignable
+
+arr ---> 
+let arr : number[] = [2,5,10,56]
+console.log(arr)
+
+||    OR
+
+let arr:Array<number> = [2,'somethig',10,56]
+console.log(arr)  //Type 'string' is not assignable to type 'number'
+  
+
+  
+// let arr :any =["hello", 1,true]
+// console.log(arr)
+
+
+
+_______________________________Data type of parameter
+
+// let myFunc = (a:number,b:string)=>{
+//     console.log(a,b)
+// }
+
+// myFunc(1,16) //Argument of type 'number' is not assignable to parameter of type 'string'.
+
+
+
+
+____________________________________________datatype of function return
+let add = (a:number,b:string):number =>{
+    let newVar = a +b 
+    console.log(typeof newVar)
+    return newVar
+    //type string is not assignable to number
+}
+
+const func=  add(1,"12")
+ console.log(func)
+
+
+js topic obj ==>
+let obj = {
+    name :"hira",
+    email:"hira@gmail.com",
+    password:"76gsdfcvas",
+    phone:273648
+          }
+obj.name propersties repeat to handle this use destructuring
+
+
+
+let obj = {
+    name :"hira",
+    email:"hira@gmail.com",
+    password:"76gsdfcvas",
+    phone:273648
+          }
+const {name, email,password,phone} = obj
+cosnole.log(phone)
+
+
+
+
+desturcuture in object with function 
+function details ({name,phone, password}){
+  console.log(email)
+
+}
+const myobj = {
+    name :"hira",
+    email:"hira@gmail.com",
+    password:"76gsdfcvas",
+    phone:273648
+          }
+details(myobj)
+
+
+ react native ------------- props
+
+
+ use to pass data from parent to child
