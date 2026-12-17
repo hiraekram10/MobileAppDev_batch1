@@ -1,0 +1,30 @@
+design library ---> tailwindcss (nativewind)
+
+1. npm install nativewind run this commadn on comman on cmd 
+to setup tailwindcss
+2. Run npx tailwindcss init to create a tailwind.config.js file
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  // NOTE: Update this to include the paths to all files that contain Nativewind classes.
+  content: ["./App.tsx", "./components/**/*.{js,jsx,ts,tsx}"],
+  presets: [require("nativewind/preset")],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}
+
+
+
+ifyou gaet any error in tsconfig use 
+module :"esnext"
+in your compiler option object other not use this o[ption]
+
+
+
+how to install tailwind
+npm install --save-dev tailwindcss
+
+
+
+
